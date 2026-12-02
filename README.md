@@ -1,4 +1,4 @@
-## APLIKASI MUSIK STREAMING
+## APLIKASI MUSIK STREAMING - TUI
 
 ## Identitas
 - Nama kelompok: Kelompok Warung
