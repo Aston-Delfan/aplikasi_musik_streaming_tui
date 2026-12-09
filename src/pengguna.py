@@ -1,8 +1,9 @@
+from abc import ABC, abstractmethod
 from exceptions import BatasSkipHabisError, UnduhanDuplikatError, UsernameKosongError
 from playlist import Playlist
 
 
-class Pengguna:
+class Pengguna(ABC):
     def __init__(self, username):
         self.username = username
         self._playlists = [Playlist("Lagu Disukai")]
@@ -22,6 +23,7 @@ class Pengguna:
         self._playlists.append(playlist)
         return playlist
 
+    @abstractmethod
     def putar(self, audio):
         return audio.putar()
 

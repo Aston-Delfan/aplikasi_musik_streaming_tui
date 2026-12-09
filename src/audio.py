@@ -1,7 +1,8 @@
+from abc import ABC, abstractmethod
 from exceptions import DurasiTidakValidError
 
 
-class Audio:
+class Audio(ABC):
     jumlah_audio = 0
 
     def __init__(self, judul, durasi):
@@ -27,5 +28,6 @@ class Audio:
     def format_durasi(detik):
         return f"{detik // 60}:{detik % 60:02d}"
 
+    @abstractmethod
     def putar(self):
         return f"Memutar {self._judul}"
