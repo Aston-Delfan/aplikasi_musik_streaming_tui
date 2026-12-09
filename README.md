@@ -42,7 +42,7 @@ Aplikasi musik streaming sederhana. `Audio` adalah class induk dengan turunan `L
 - `raise ... from e`: dipakai pada `Lagu.dari_teks`, penyebab aslinya ditampilkan lewat `e.__cause__`.
 - EAFP: `Lagu.dari_teks` langsung melakukan `split` dan `int`, lalu menangkap `ValueError`. Di `main.py`, operasi `tambah_lagu`, `skip`, dan `unduh` langsung dijalankan di dalam `try`, lalu kegagalannya ditangkap tanpa pemeriksaan di muka.
 - LBYL: `Playlist.tambah_lagu`, `PenggunaFree.skip`, dan `DownloadMixin.unduh` memeriksa aturan bisnis lebih dulu karena murah diperiksa.
-- Class domain tidak mencetak pesan error. Penampilan pesan dilakukan di `main.py`.
+- Class domain tidak mencetak pesan error. Penampilan pesan dilakukan di file `main.py`.
 
 ## Cara Menjalankan
 ```
