@@ -91,14 +91,17 @@ Basis data disimpan secara lokal di `data/musik_streaming.db` dengan `PRAGMA for
 ## (d) Daftar Fitur dan Tangkapan Layar
 
 - **Katalog & Pemutar Audio**: Melihat daftar lagu & podcast, pencarian judul/artis, tambah lagu/podcast (termasuk input cepat `judul-artis-menit:detik`), ubah data audio, hapus audio, putar audio (polimorfik sesuai tipe pengguna), skip lagu (dengan pengurangan batas skip untuk Free), serta unduh audio (khusus Premium).
+> - `![Tampilan Katalog & Pemutar](docs/katalog&pemutar.jpeg)`
+> - `![Tampilan Katalog & Pemutar](docs/katalog&pemutar2.jpeg)`
 - **Manajemen Playlist**: Membuat playlist baru, mengubah nama playlist, menghapus playlist, menambah audio dari katalog ke playlist, dan menghapus audio dari playlist.
+> - `![Tampilan Playlist](docs/playlist.jpeg)`
 - **Manajemen Pengguna & Unduhan**: Melihat daftar pengguna, mengganti pengguna aktif, menambah/mengubah/menghapus pengguna, reset batas skip pengguna Free, dan melihat daftar unduhan pengguna aktif.
+> - `![Tampilan Pengguna & Unduhan](docs/pengguna&unduhan.jpeg)`
+> - `![Tampilan Pengguna & Unduhan](docs/pengguna&unduhan2.jpeg)`
 - **Navigasi & Keluar**: Tampilan bertab menggunakan Textual dengan shortcut keyboard (`q` untuk Keluar, `r` untuk Refresh) serta tombol **Keluar**.
+> - `![Tampilan Keluar](docs/keluar.jpeg)`
+> - `![Tampilan Navigasi](docs/navigasi.jpeg)`
 
-> **Catatan Tangkapan Layar**: Setelah menjalankan aplikasi di terminal lokal, tambahkan tangkapan layar ke folder `docs/` dan tautkan di bawah ini:
-> - `![Tampilan Katalog & Pemutar](docs/screenshot_katalog.png)`
-> - `![Tampilan Playlist](docs/screenshot_playlist.png)`
-> - `![Tampilan Pengguna & Unduhan](docs/screenshot_pengguna.png)`
 
 ---
 
